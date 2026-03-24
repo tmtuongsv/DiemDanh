@@ -1,0 +1,15 @@
+{
+  "name": "diemdanh",
+  "version": "1.0.0",
+  "description": "Ứng dụng điểm danh bằng ảnh + GPS, chạy 100% trên Google Workspace.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/clasp": "^3.3.0"
+  }
+}
